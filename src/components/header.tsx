@@ -11,6 +11,7 @@ const navLinks = [
   { href: '/compare', label: 'Compare' },
   { href: '/scholarships', label: 'Scholarships' },
   { href: '/skills', label: 'Skills' },
+  { href: '/qna', label: 'Q&A' },
 ];
 
 export default function Header() {
