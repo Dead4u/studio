@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "success-story-1",
+      "description": "A student smiling in a graduation gown.",
+      "imageUrl": "https://picsum.photos/seed/grad1/600/400",
+      "imageHint": "student graduation"
+    },
+    {
+      "id": "success-story-2",
+      "description": "A young professional working on a laptop.",
+      "imageUrl": "https://picsum.photos/seed/work1/600/400",
+      "imageHint": "professional working"
+    },
+    {
+      "id": "college-campus-1",
+      "description": "A beautiful college campus on a sunny day.",
+      "imageUrl": "https://picsum.photos/seed/campus1/800/600",
+      "imageHint": "college campus"
+    },
+    {
+      "id": "skill-workshop-1",
+      "description": "Students in a workshop learning a new skill.",
+      "imageUrl": "https://picsum.photos/seed/skill1/800/600",
+      "imageHint": "students workshop"
+    }
+  ]
 }
